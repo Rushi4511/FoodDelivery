@@ -1,0 +1,154 @@
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\appsettings.Development.json
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\appsettings.json
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.staticwebassets.endpoints.json
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.exe
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.deps.json
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.runtimeconfig.json
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.pdb
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\BCrypt.Net-Next.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\MySqlConnector.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Pomelo.EntityFrameworkCore.MySql.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.csproj.AssemblyReference.cache
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.GeneratedMSBuildEditorConfig.editorconfig
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.AssemblyInfoInputs.cache
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.AssemblyInfo.cs
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.csproj.CoreCompileInputs.cache
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.MvcApplicationPartsAssemblyInfo.cs
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.MvcApplicationPartsAssemblyInfo.cache
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.sourcelink.json
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\scopedcss\bundle\AdminRiderService.styles.css
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets.build.json
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets.development.json
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\swae.build.ex.cache
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\AdminRid.7AAC2340.Up2Date
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\refint\AdminRiderService.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.pdb
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.genruntimeconfig.cache
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\ref\AdminRiderService.dll
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets\msbuild.AdminRiderService.Microsoft.AspNetCore.StaticWebAssets.props
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets\msbuild.build.AdminRiderService.props
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.AdminRiderService.props
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.AdminRiderService.props
+E:\CDAC Project\fooddelivery-app\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\appsettings.json
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.exe
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.deps.json
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.runtimeconfig.json
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.pdb
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\BCrypt.Net-Next.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\MySqlConnector.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.sourcelink.json
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets\msbuild.AdminRiderService.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets\msbuild.build.AdminRiderService.props
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.AdminRiderService.props
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.AdminRiderService.props
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\scopedcss\bundle\AdminRiderService.styles.css
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRid.7AAC2340.Up2Date
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\refint\AdminRiderService.dll
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.pdb
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.genruntimeconfig.cache
+C:\Users\DELL\OneDrive\Desktop\proj\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\ref\AdminRiderService.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\appsettings.Development.json
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\appsettings.json
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.staticwebassets.endpoints.json
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.exe
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.deps.json
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.runtimeconfig.json
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\AdminRiderService.pdb
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\BCrypt.Net-Next.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\MySqlConnector.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Pomelo.EntityFrameworkCore.MySql.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.csproj.AssemblyReference.cache
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.GeneratedMSBuildEditorConfig.editorconfig
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.AssemblyInfoInputs.cache
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.AssemblyInfo.cs
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.csproj.CoreCompileInputs.cache
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.MvcApplicationPartsAssemblyInfo.cs
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.MvcApplicationPartsAssemblyInfo.cache
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.sourcelink.json
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\scopedcss\bundle\AdminRiderService.styles.css
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets.build.json
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets.development.json
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRid.7AAC2340.Up2Date
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\refint\AdminRiderService.dll
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.pdb
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\AdminRiderService.genruntimeconfig.cache
+D:\CDAC-Food-Delivery\backend\AdminRiderService\obj\Debug\net8.0\ref\AdminRiderService.dll
